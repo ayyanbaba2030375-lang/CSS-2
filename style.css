@@ -1,0 +1,50 @@
+body {
+  background-color: #d3d3d3;
+  font-family: Georgia, serif;
+  color: #555;
+  margin: 0;
+  padding: 0;
+}
+
+/* Header Styling */
+header {
+  background-color: #fde2e2;
+  padding: 10px;
+}
+
+h1 {
+  color: darkred;
+  font-size: 2em;
+  margin: 0;
+}
+
+/* Links Styling */
+ul {
+  list-style-type: disc;
+}
+
+a {
+  text-decoration: none;
+  color: green;
+  background-color: #e6ffe6;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+/* Highlight Section */
+.highlight {
+  background-color: #fffff0;
+  color: #b36b00;
+  padding: 5px;
+  margin-top: 10px;
+}
+
+/* Footer */
+footer {
+  margin-top: 20px;
+  padding: 10px;
+  font-size: 14px;
+  color: #555;
+}
